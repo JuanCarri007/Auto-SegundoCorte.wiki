@@ -19,3 +19,5 @@ Con el objetivo de tener claros los procesos a seguir para completar con los req
 
 # Código en OpenPLC
 Posterior a la realización del diagrama de secuencia, se diseñó lo que sería la solución en OpenPLC, a continuación se muestra el archivo con el código hecho en diagrama ladder
+
+# Desarrollo e implementación del proceso de automatización
