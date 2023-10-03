@@ -15,3 +15,5 @@ Con el objetivo de tener claros los procesos a seguir para completar con los req
 
 ![Diagrama en blanco](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/1e07daec-30fe-4f27-b50d-c652b3851098)
 <div>
+#Código en OpenPLC
+Posterior a la realización del diagrama de secuencia, se diseñó lo que sería la solución en OpenPLC, a continuación se muestra el archivo con el código hecho en diagrama ladder
