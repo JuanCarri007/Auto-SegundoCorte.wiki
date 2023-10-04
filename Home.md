@@ -31,8 +31,6 @@ Cabe resaltar que, las llegadas y la finalización de los diferentes procesos se
 3. Para el proceso de llenado, se realizará mediante una máquina selladora la cual, al llegar una botella con el jugo se encargará de sellarla y indicará la correcta finalización del proceso mediante un sensor infrarrojo que, detecte la tapa en la parte superior.
 4. Finalmente, cuando el producto preparado sale a proceso de alistamiento y despacho, se contará un producto más en la producción para medir la productividad.
 De manera transversal, el sistema contará con 2 botones: De inicio y fin de la línea de producción.
-# Código en OpenPLC
-Posterior a la realización del diagrama de secuencia, se diseñó lo que sería la solución en OpenPLC, a continuación se muestra el archivo con el código hecho en diagrama ladder
 
 # Desarrollo e implementación del proceso de automatización
 ## Definición de variables
@@ -42,9 +40,6 @@ Las variables globales para el proyecto son las siguientes:
 ![image](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/a61cfdcb-be7c-4dbc-b2c8-6de33b283205)
 
 </div>
-
-## Desarrollo del HMI
-Para el HMI, se implementó varios timers, blinks y triggers con el objetivo de crear las diferentes animaciones que e interacciones (encendido, apagado, reset) del proceso.
 
 ## Lógica Ladder
 La lógica Ladder basada en codesys es la siguiente
