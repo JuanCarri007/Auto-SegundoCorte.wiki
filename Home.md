@@ -39,7 +39,7 @@ Posterior a la realización del diagrama de secuencia, se diseñó lo que sería
 Las variables globales para el proyecto son las siguientes:
 <div align="center">
 
-![image](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/03643de0-774b-4f32-8d76-ba97f850cf22)
+![image](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/a61cfdcb-be7c-4dbc-b2c8-6de33b283205)
 
 </div>
 
