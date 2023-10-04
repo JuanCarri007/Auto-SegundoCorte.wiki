@@ -35,5 +35,22 @@ De manera transversal, el sistema contará con 2 botones: De inicio y fin de la 
 Posterior a la realización del diagrama de secuencia, se diseñó lo que sería la solución en OpenPLC, a continuación se muestra el archivo con el código hecho en diagrama ladder
 
 # Desarrollo e implementación del proceso de automatización
+## Definición de variables
+Las variables globales para el proyecto son las siguientes:
+<div align="center">
+
+![image](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/03643de0-774b-4f32-8d76-ba97f850cf22)
+
+</div>
+
 ## Desarrollo del HMI
 Para el HMI, se implementó varios timers, blinks y triggers con el objetivo de crear las diferentes animaciones que e interacciones (encendido, apagado, reset) del proceso.
+
+## Lógica Ladder
+La lógica Ladder basada en codesys es la siguiente
+
+<div align="center">
+
+![image](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/82dc472b-3a9f-41ec-93b9-cf68a21128b4)
+
+</div>
