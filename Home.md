@@ -49,3 +49,13 @@ La lógica Ladder basada en codesys es la siguiente
 ![image](https://github.com/JuanCarri007/Auto-SegundoCorte/assets/71296301/82dc472b-3a9f-41ec-93b9-cf68a21128b4)
 
 </div>
+
+# Retos
+* Uno de los principales retos encontrados durante el proceso tuvo relación con la adaptación a las tecnologías y los componentes que abarcan estos desarrollos.
+
+# Conclusiones
+Durante el proceso de diseño de la solución del segundo corte de Automatización y control de procesos, se llegó a las siguientes conclusiones:
+* El desarrollo de proyectos enfocados a la Automatización y control de un proceso requiere de conocimientos avanzados que nos permiten guiar el proceso de manera más efectiva.
+* Por otra parte, es importante que el diseño del sistema se revise para adaptarlo a las condiciones del entorno en el que se va a implementar.
+* Es necesario identificar a tiempo los desafíos técnicos que representa la elaboración de un proyecto a tal magnitud.
+* Es esencial revisar críticamente los errores y problemas que surgieron durante la implementación y utilizarlos para mejorar los futuros proyectos.
