@@ -29,8 +29,11 @@ Cabe resaltar que, las llegadas y la finalización de los diferentes procesos se
 > 1. El llenado de botellas se va a implementar mediante un proceso automático, que se va a encargar de vertir el jugo de naranja desde el contenedor de la botella mediante una válvula que se encargue de controlar el flujo. El proceso comienza cuando llega una botella vacía desde la banda, y el final cuando la botella llene a una capacidad de 1 litro, lo cual será detectado mediante un sensor infrarrojo posicionado a la altura de su máxima capacidad.
 > 2. Por otra parte, el contenedor va a contar con una alerta visual mediante un led al vaciarse, lo cual será detectado mediante un sensor infrarrojo.
 3. Para el proceso de llenado, se realizará mediante una máquina selladora la cual, al llegar una botella con el jugo se encargará de sellarla y indicará la correcta finalización del proceso mediante un sensor infrarrojo que, detecte la tapa en la parte superior.
-
+4. Finalmente, cuando el producto preparado sale a proceso de alistamiento y despacho, se contará un producto más en la producción para medir la productividad.
+De manera transversal, el sistema contará con 2 botones: De inicio y fin de la línea de producción.
 # Código en OpenPLC
 Posterior a la realización del diagrama de secuencia, se diseñó lo que sería la solución en OpenPLC, a continuación se muestra el archivo con el código hecho en diagrama ladder
 
 # Desarrollo e implementación del proceso de automatización
+## Desarrollo del HMI
+Para el HMI, se implementó varios timers, blinks y triggers con el objetivo de crear las diferentes animaciones que e interacciones (encendido, apagado, reset) del proceso.
