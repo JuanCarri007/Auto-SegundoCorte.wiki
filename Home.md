@@ -17,6 +17,17 @@ Con el objetivo de tener claros los procesos a seguir para completar con los req
 
 </div>
 
+# Propuesta de solución
+Dado que las actividades mencionadas previamente se hacen de forma manual, se realiza la siguiente propuesta de solución de automatización del proceso:
+1. El transporte de las botellas se puede realizar de mediante la banda transportadora, pero el trabajo manual de activación y desactivación de la banda se plantea automatizar de la siguiente manera:
+> a. Las botellas vacías van a colocarse sobre la banda transportadora, donde avanzarán hasta la zona de llenado, momento en el que se detendrá la máquina.
+> b. Para cuando la botella sea llenada, la banda transportadora volverá a activarse, para posteriormente llegar a la sección de sellado.
+> c. Luego de realizar el sellado de la botella, se volverá a activar la banda transportadora para realizar la entrega al proceso de alistamiento y despacho.
+Cabe resaltar que, las llegadas y la finalización de los diferentes procesos serán controladas por medio de sensores de proximidad.
+2. El proceso de vertido de jugo de naranja se propone de la siguiente manera:
+> a. El llenado de botellas se va a implementar mediante un proceso automático, que se va a encargar de vertir el jugo de naranja desde el contenedor de la botella mediante una válvula que se encargue de controlar el flujo. El proceso comienza cuando llega una botella vacía desde la banda, y el final cuando la botella llene a una capacidad de 1 litro, lo cual será detectado mediante un sensor infrarrojo posicionado a la altura de su máxima capacidad.
+> b. Por otra parte, el contenedor va a contar con una alerta visual mediante un led al vaciarse, lo cual será detectado mediante un sensor infrarrojo.
+3. Para el proceso de llenado, se realizará mediante una máquina selladora la cual, al llegar una botella con el jugo se encargará de sellarla y indicará la correcta finalización del proceso mediante un sensor infrarrojo que, detecte la tapa en la parte superior.
 # Código en OpenPLC
 Posterior a la realización del diagrama de secuencia, se diseñó lo que sería la solución en OpenPLC, a continuación se muestra el archivo con el código hecho en diagrama ladder
 
